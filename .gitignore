@@ -1,0 +1,31 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+*.sym
+*.lss
+
+# KiCad temporary and backup files
+*-backups/
+*.lck
+~*.lck
+*.bak
+*.bck
+*.000
+*-cache.lib
+fp-info-cache
+_autosave-*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+*.tmp
+*.swp
+*.swo
+*~
